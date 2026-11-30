@@ -12,7 +12,7 @@ License:
 status: draft
 released: false
 class: specification
-date: 2026-11-11
+date: 2026-11-20
 paragraph_numbering: no
 header-includes: |
   \newenvironment{smallcode}{\begin{footnotesize}}{\end{footnotesize}}
@@ -51,7 +51,7 @@ owners. IETF is a registered trademark of IETF Trust.
 
 | Revision | Date | Author(s) | Description |
 |:----------|:------------|:--------------------------------------------|:-------------------|
-| 0.8.0 | 2026-11-11 | Xiling Sun (Microsoft)<br>\newline Roksana Golizadeh Mojarad (Microsoft)<br>\newline Raghu Krishnamurthy (NVIDIA) | Address Steering Committee review feedback |
+| 0.8.0 | 2026-11-20 | Xiling Sun (Microsoft)<br>\newline Roksana Golizadeh Mojarad (Microsoft)<br>\newline Raghu Krishnamurthy (NVIDIA) | Address Steering Committee review feedback |
 
 ---
 
